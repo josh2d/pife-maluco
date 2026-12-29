@@ -13,7 +13,7 @@ sem instalar nada e sem conta.
 
 ## Sobre esta página
 
-Versão web retrato (v1.1.0, com escolha de baralhos e juros) feita com Godot, publicada via GitHub Pages.
+Versão web retrato (v1.2.0, com baralhos, juros, vales da lojinha e cartas mágicas) feita com Godot, publicada via GitHub Pages.
 Os binários do jogo (`index.wasm`, `index.pck`) viajam comprimidos em
 arquivos de texto `*.partNN.txt` e são reconstruídos no navegador pelo
 `loader.js` (com [pako](https://github.com/nodeca/pako), licenças MIT/Zlib
