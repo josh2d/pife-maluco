@@ -29,13 +29,20 @@ html, body, #canvas {
 
 html, body {
 	width: 100%;
+	/* Altura visível real: no Chrome mobile a barra do navegador e
+	   a barra do Android roubam altura; 100% pode incluir área
+	   escondida atrás delas e cortar Jogar/Descartar embaixo
+	   (print do Carlos v1.8.3). dvh + visualViewport acompanham
+	   a área que a pessoa realmente vê. */
 	height: 100%;
+	height: 100dvh;
 	overscroll-behavior: none;
 }
 
 body {
 	position: fixed;
 	inset: 0;
+	height: var(--app-height, 100dvh);
 	color: white;
 	background-color: #1e5c3a;
 	overflow: hidden;
@@ -149,7 +156,7 @@ body {
 		<script src="loader.js"></script>
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":1715052,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":""};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":1714684,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":""};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
