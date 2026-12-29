@@ -1,9 +1,9 @@
 # Pife Maluco — jogar no navegador (iPhone/Safari)
 
 Página pública e gratuita do **Pife Maluco**, o Pife com 94 coringas:
-monte trincas e sequências, junte coringas com poderes malucos, suba o
-nível das jogadas com cartas de planeta e feche os 3 jogos da mão para
-gritar **BATER!**
+escolha um dos 11 baralhos, monte trincas e sequências, junte coringas
+com poderes malucos, suba o nível das jogadas com cartas de planeta e
+feche os 3 jogos da mão para gritar **BATER!**
 
 ▶ **Jogar:** https://josh2d.github.io/pife-maluco/
 
@@ -13,7 +13,7 @@ sem instalar nada e sem conta.
 
 ## Sobre esta página
 
-Versão web retrato (v1.0.10) feita com Godot, publicada via GitHub Pages.
+Versão web retrato (v1.1.0, com escolha de baralhos e juros) feita com Godot, publicada via GitHub Pages.
 Os binários do jogo (`index.wasm`, `index.pck`) viajam comprimidos em
 arquivos de texto `*.partNN.txt` e são reconstruídos no navegador pelo
 `loader.js` (com [pako](https://github.com/nodeca/pako), licenças MIT/Zlib
