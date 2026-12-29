@@ -13,7 +13,7 @@ sem instalar nada e sem conta.
 
 ## Sobre esta página
 
-Versão web retrato (v1.8.1 — correção do botão Voltar do Como Jogar/Álbum, que podia ficar morto ao abrir um pelo outro; cor de fundo à escolha na paleta, salva no aparelho, e partida que salva sozinha para continuar depois pelo menu; com baralhos, dificuldades destraváveis, juros, vales da lojinha, cartas mágicas, rodadas de chefão nas rodadas 4 e 8, pacotinhos na lojinha e cartas especiais no monte) feita com Godot, publicada via GitHub Pages.
+Versão web retrato (v1.8.2 — cartas da mão e coringas bem maiores no celular e no horizontal, e mesa de chefão cabendo inteira na tela (Jogar/Descartar/BATER! sem cortar); cor de fundo à escolha na paleta, salva no aparelho, e partida que salva sozinha para continuar depois pelo menu; com baralhos, dificuldades destraváveis, juros, vales da lojinha, cartas mágicas, rodadas de chefão nas rodadas 4 e 8, pacotinhos na lojinha e cartas especiais no monte) feita com Godot, publicada via GitHub Pages.
 Os binários do jogo (`index.wasm`, `index.pck`) viajam comprimidos em
 arquivos de texto `*.partNN.txt` e são reconstruídos no navegador pelo
 `loader.js` (com [pako](https://github.com/nodeca/pako), licenças MIT/Zlib
