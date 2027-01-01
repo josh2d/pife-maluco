@@ -4,7 +4,7 @@
 // publicação foi feita só com arquivos de texto. Para o Godot, o
 // fetch devolve exatamente os bytes originais.
 (function () {
-  var FILES = {"index.wasm": {"parts": ["index.wasm.part00.txt", "index.wasm.part01.txt", "index.wasm.part02.txt", "index.wasm.part03.txt", "index.wasm.part04.txt", "index.wasm.part05.txt", "index.wasm.part06.txt", "index.wasm.part07.txt"], "size": 32012415}, "index.pck": {"parts": ["index.pck.part00.txt", "index.pck.part01.txt"], "size": 2084164}};
+  var FILES = {"index.wasm": {"parts": ["index.wasm.part00.txt", "index.wasm.part01.txt", "index.wasm.part02.txt", "index.wasm.part03.txt", "index.wasm.part04.txt", "index.wasm.part05.txt", "index.wasm.part06.txt", "index.wasm.part07.txt"], "size": 32012415}, "index.pck": {"parts": ["index.pck.part00.txt", "index.pck.part01.txt"], "size": 2085188}};
   var cache = {};
   var realFetch = window.fetch.bind(window);
   function load(name) {
