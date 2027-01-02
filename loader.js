@@ -10,7 +10,7 @@
 // com partes antigas (era o erro "Tamanho inesperado em index.pck").
 // Se mesmo assim algo vier trocado, tenta de novo ignorando o cache.
 (function () {
-  var FILES = {"index.wasm": {"parts": ["index.wasm.part00.txt", "index.wasm.part01.txt", "index.wasm.part02.txt", "index.wasm.part03.txt", "index.wasm.part04.txt", "index.wasm.part05.txt", "index.wasm.part06.txt", "index.wasm.part07.txt"], "size": 32012415}, "index.pck": {"parts": ["index.pck.d89c6691.part00.txt", "index.pck.d89c6691.part01.txt"], "size": 2085188}};
+  var FILES = {"index.wasm": {"parts": ["index.wasm.part00.txt", "index.wasm.part01.txt", "index.wasm.part02.txt", "index.wasm.part03.txt", "index.wasm.part04.txt", "index.wasm.part05.txt", "index.wasm.part06.txt", "index.wasm.part07.txt"], "size": 32012415}, "index.pck": {"parts": ["index.pck.2ec772a0.part00.txt", "index.pck.2ec772a0.part01.txt"], "size": 2085300}};
   var cache = {};
   var realFetch = window.fetch.bind(window);
   function attempt(name, fresh) {
